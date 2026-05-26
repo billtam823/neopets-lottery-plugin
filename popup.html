@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neopian Lottery Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <img class="header-icon" src="https://images.neopets.com/trophies/58_1.gif" alt="Trophy">
+    <div class="header-text">
+      <h1>Neopian Lottery</h1>
+      <p>Minimum-overlap ticket generator</p>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="row btn-row">
+      <button id="btn-generate" class="btn btn-blue">Generate 20 Tickets</button>
+      <button id="btn-clear" class="btn btn-grey">Clear</button>
+    </div>
+    <div id="error-msg" class="error-msg" style="display:none;"></div>
+    <div class="row">
+      <label class="interval-label">
+        Interval:
+        <input id="interval-min" type="number" min="1" max="299" value="3">
+        –
+        <input id="interval-max" type="number" min="2" max="300" value="7">
+        s between buys
+      </label>
+    </div>
+    <div class="row btn-row">
+      <button id="btn-start" class="btn btn-green" disabled>▶ Start Auto-Buy</button>
+      <button id="btn-stop" class="btn btn-red" disabled>■ Stop</button>
+    </div>
+  </div>
+
+  <div class="status-bar">
+    <span id="status-dot" class="dot idle"></span>
+    <span id="status-text">Idle — generate tickets to begin</span>
+    <span id="progress-text" class="progress-text">0 / 20</span>
+  </div>
+
+  <div id="result-banner" class="result-banner" style="display:none;">
+    <span id="result-icon" class="result-icon"></span>
+    <div class="result-body">
+      <strong id="result-title"></strong>
+      <span id="result-detail"></span>
+    </div>
+  </div>
+
+  <div class="ticket-container">
+    <table class="ticket-table">
+      <thead>
+        <tr>
+          <th class="col-num">#</th>
+          <th class="col-numbers">Numbers</th>
+          <th class="col-status">Status</th>
+        </tr>
+      </thead>
+      <tbody id="ticket-tbody">
+        <tr>
+          <td colspan="3" class="empty-msg">Click "Generate 20 Tickets" to begin</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer">
+    Developed by <strong>Bill Tam</strong> &mdash;
+    <a href="https://github.com/billtam823/neopets-lottery-plugin" target="_blank">View on GitHub</a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
