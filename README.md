@@ -2,8 +2,6 @@
 
 A Chrome extension that generates 20 minimum-overlap lottery tickets and auto-buys them on the [Neopets Lottery](https://www.neopets.com/lottery.phtml) page.
 
-Developed by **[Bill Tam](https://github.com/billtam823/neopets-lottery-plugin)**
-
 > **Credit:** The ticket optimisation idea originates from K.M. Liu's analysis of the Neopian Lottery at  
 > https://www.andrew.cmu.edu/user/kmliu/neopets/details.html
 
@@ -131,9 +129,9 @@ Winning the Neopian Lottery earns you a trophy on your lookup and, if you visit 
 
 ### Avatars
 
-![Win the Neopian Lottery](avatars/498.gif) **Win the Neopian Lottery** — awarded when you win the lottery draw.
+![Win the Neopian Lottery](avatars/498.gif) 
 
-![Visit the lottery page](avatars/497.gif) **Visit the lottery page** — visit the lottery page after winning.
+**Win the Neopian Lottery** — awarded when you win the lottery draw and visit the lottery page after winning.
 
 ---
 
